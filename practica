@@ -1,77 +1,21 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tabla con Colores</title>
-    <style>
-        body {
-            background-color: #f2f2f2; /* Fondo gris claro */
-            font-family: Arial, sans-serif;
-            text-align: center;
-        }
-
-        h1 {
-            color: #3366cc; /* Azul */
-        }
-
-        table {
-            margin: 20px auto;
-            border-collapse: collapse;
-            width: 60%;
-            background-color: #ffffff;
-            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
-        }
-
-        th {
-            background-color: #4CAF50; /* Verde */
-            color: white;
-            padding: 10px;
-            font-size: 18px;
-        }
-
-        td {
-            border: 1px solid #ddd;
-            padding: 8px;
-            font-size: 16px;
-            color: #333;
-        }
-
-        tr:nth-child(even) {
-            background-color: #f9f9f9;
-        }
-
-        tr:hover {
-            background-color: #d1e7dd; /* Verde suave al pasar el mouse */
-        }
-    </style>
+  <meta charset="UTF-8">
+  <title>Tabla simple</title>
 </head>
 <body>
 
-    <h1>Tabla de Ejemplo</h1>
+  <h1 style="color: blue; font-family: Arial;">Mi tabla</h1>
 
-    <table>
-        <tr>
-            <th>Nombre</th>
-            <th>Edad</th>
-            <th>Ciudad</th>
-        </tr>
-        <tr>
-            <td>Ana</td>
-            <td>22</td>
-            <td>Madrid</td>
-        </tr>
-        <tr>
-            <td>Juan</td>
-            <td>25</td>
-            <td>Barcelona</td>
-        </tr>
-        <tr>
-            <td>Lucía</td>
-            <td>20</td>
-            <td>Valencia</td>
-        </tr>
-    </table>
+    <tr style="background:#ffd966; color:#000;">
+      <th>Nombre</th>
+      <th>Edad</th>
+      <th>Ciudad</th>
+    </tr>
+    
+
+  </table>
 
 </body>
 </html>
